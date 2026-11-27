@@ -6,7 +6,6 @@ import { faGithubSquare, faLinkedin } from '@fortawesome/free-brands-svg-icons';
 import DeveloperSvg from '../utils/developerSvg';
 import Particles from '../utils/particles';
 import { profile } from '../content';
-import About from './About';
 import TechText from './TechText';
 import DecryptedText from './DecryptedText';
 import SkillsGraph from './SkillsGraph';
@@ -23,7 +22,7 @@ export default function Home() {
   return (
     <>
       <CustomNav />
-      <main>
+      <main className="home-page">
         <section ref={hero} className="home-hero" aria-label="Introduction">
           <Particles />
           <Container className="home-container">
@@ -64,7 +63,6 @@ export default function Home() {
           </Container>
         </section>
         <SkillsGraph hero={hero} />
-        <About />
       </main>
     </>
   );

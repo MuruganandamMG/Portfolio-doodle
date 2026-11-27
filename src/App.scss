@@ -86,8 +86,35 @@ $primaryColorLight: #8d81a5;
 	mask-image: linear-gradient(#000 72%, transparent);
 }
 
-.particle-container > div {
-	height: 100%;
+.particle-pair {
+	position: absolute;
+	width: clamp(12px, 2vw, 24px);
+	height: 1px;
+	background: currentColor;
+	color: #6e969b;
+	opacity: 0.6;
+	rotate: -24deg;
+	animation: particle-pair-drift 10s ease-in-out infinite alternate;
+
+	&::before,
+	&::after {
+		content: '';
+		position: absolute;
+		top: 50%;
+		width: 4px;
+		aspect-ratio: 1;
+		translate: 0 -50%;
+		border-radius: 50%;
+		background: currentColor;
+	}
+
+	&::before { left: 0; }
+	&::after { right: 0; }
+}
+
+@keyframes particle-pair-drift {
+	from { translate: -7px 6px; }
+	to { translate: 10px -8px; }
 }
 
 .color-name-blue {
@@ -139,6 +166,7 @@ $primaryColorLight: #8d81a5;
 	display: flex;
 	align-items: center;
 	margin-block: clamp(-0.625rem, -0.8vw, -0.3125rem);
+	margin-bottom: 0.1 rem;
 	font-family: 'Space Grotesk', sans-serif;
 	font-weight: 700;
 }
@@ -151,6 +179,7 @@ $primaryColorLight: #8d81a5;
 
 .hero-name-word {
 	position: relative;
+	margin-left: -0.5rem;
 	display: flex;
 	align-items: center;
 	flex: 1;

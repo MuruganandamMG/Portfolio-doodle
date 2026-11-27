@@ -15,7 +15,7 @@ export default function About() {
             {profile.bio && <p>{profile.bio}</p>}
           </div>
           <div className="text-center mt-5">
-            <img src="/static/images/programmer.svg" alt="" className="programmer" />
+            <img src={`${import.meta.env.BASE_URL}static/images/programmer.svg`} alt="" className="programmer" />
           </div>
         </Col>
       </Row>

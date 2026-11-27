@@ -32,4 +32,5 @@ Store public images and the public version of your résumé under `public/static
 ## Attribution
 
 The original MIT license and copyright notice are in `LICENSE`.
-The hero uses React Bits TechText by David Haz under the license in `public/licenses/react-bits.txt`.
+The hero uses React Bits TechText and DecryptedText by David Haz under the license in `public/licenses/react-bits.txt`.
+The skills transition uses React Bits ParticleText and LightTunnel under the same license.

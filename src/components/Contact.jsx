@@ -7,9 +7,9 @@ import { profile } from "../content";
 import ContactSvg from "../utils/contactSvg";
 
 const contactDetails = [
-  { type: 'Email', label: 'Email', data: profile.email, href: `mailto:${profile.email}`, iconSrc: '/static/icons/gmail.svg', icon: faEnvelope },
-  { type: 'LinkedIn', label: 'LinkedIn', data: profile.linkedin, href: profile.linkedin, iconSrc: '/static/icons/linkedin.svg', icon: faLinkedinIn },
-  { type: 'Contact number', label: 'Phone', data: profile.phone, href: `tel:${profile.phone}`, iconSrc: '/static/icons/phone.png', icon: faPhoneAlt },
+  { type: 'Email', label: 'Email', data: profile.email, href: `mailto:${profile.email}`, iconSrc: `${import.meta.env.BASE_URL}static/icons/gmail.svg`, icon: faEnvelope },
+  { type: 'LinkedIn', label: 'LinkedIn', data: profile.linkedin, href: profile.linkedin, iconSrc: `${import.meta.env.BASE_URL}static/icons/linkedin.svg`, icon: faLinkedinIn },
+  { type: 'Contact number', label: 'Phone', data: profile.phone, href: `tel:${profile.phone}`, iconSrc: `${import.meta.env.BASE_URL}static/icons/phone.png`, icon: faPhoneAlt },
 ].filter(contact => contact.data);
 
 const Contact = () => {
