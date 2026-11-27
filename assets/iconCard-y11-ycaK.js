@@ -1,0 +1,1 @@
+import{t as e}from"./index-RQcFb2uf.js";var t=e(),n=e=>(0,t.jsx)(`div`,{className:`d-flex justify-content-center align-items-center m-2 icon-card`,children:(0,t.jsx)(`img`,{className:`img-fluid skills-img`,src:e.src,alt:e.label,title:e.label,loading:`lazy`})});export{n as default};
